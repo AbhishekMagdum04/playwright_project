@@ -1,0 +1,215 @@
+day1 :Manual Testing
+==========================================================
+Introduction to Manual Testing
+ 
+what is Testing?
+Find the diff bet expected and actual results
+ 
+Software:
+ 
+set of inst/prog that tell system what to do.
+ 
+According to ANSI/IEEE 1059 Software Testing Standard, Testing in Software Engineering is a process of analyzing a software product or system to examining 
+a software product or system to determine whether it satisfies or fails to satisfy established conditions (i.e., defects). The testing process evaluates 
+the software products characteristics for requirements such as missing requirements, bugs, or errors in order to evaluate its reliability, security, and 
+performance.
+ 
+Software Testing:
+ 
+two ways : 1. Manual Testing: 
+           2. Automation Testing
+ 
+Manual Testing:
+ 
+Role / responsibilities of a tester:
+ 
+1. Read and understand proj documents
+2. Study your AUT(Application Under Test) if available
+3. Create the test plans, test cases based on the requirements
+4. Review and baseline the plan/ test cases with lead
+5. Execute test cases
+6. Report the bugs
+7. Once the bugs are fixed you need to retest to check if bus are removed, regression test
+==========================================================================================================
+Testing Methods: Static Testing , Dynamic Testing
+ 
+Static Testing:
+ 
+checking docs/ files
+Also known as Verifiction in s/w testing
+Verification is the process, to ensure that whether we are building the product right.
+Activities: Inspection, Reviews, Walkthrough, Static Analysis
+ 
+Dynamic Testing:
+ 
+testing your real product
+Known as Validation in s/w testing
+Validation is the process to chk whether we are building the right product.
+====================================================================================
+ 
+Three approaches:
+ 
+1. Black box testing:(behavioral ,  I/O testing)
+ 
+input ---- app as black box -- chk for the output
+ 
+2. White box testing: (Glass box testing, Clear box testing, structural testing)
+ 
+Based on the internal coding structure testing is there
+ 
+3. Grey box testing:
+ 
+Mix of white and black box testing
+ 
+================================================================================
+ 
+7 Principles of software testing
+ 
+1. Testing only proves the presence of defects.
+ 
+Bug / Failuer / Fault /Defect / Errors
+ 
+Errors: Human errors --- bugs-- failuer--
+                         defect--Fault
+ 
+2. Exhastive testing is impossible
+ 
+3. Early testing improves possibility of fixing defects
+ 
+4. Defects tends to cluster: small modules contains most of the bugs
+ 
+5. Testing is context dependent:go with different way of testing with different type of applications
+ 
+6. The pesticide paradox
+ 
+7. Absence of error fallacy: check for the wrong requirement
+ 
+=========================================================================================
+ 
+Testing Levels:
+ 
+4 main levels:
+ 
+1. Unit Testing:
+ 
+Mostly done developer
+Unit Testing is done to check whether the individual modules of the source code are working properly. i.e. testing each and every unit of the application 
+separately by the developer in the developer’s environment.
+It comes under White Box Testing
+ 
+2. Integratiion testing
+Integration Testing is the process of testing the connectivity or data transfer between a couple of unit tested modules.
+It comes under both Black Box and White Box Testing
+It is subdivided into 
+• Bottom up integration approach: drivers are mainly used in bottom-up integration testing
+• Top down integration approach: Stubs are mainly used in top-down integration testing
+• Big Bang approach
+• Hybrid approach
+ 
+3. System testing
+ 
+4. Accepatnace testing: two catagories: alpha, beta testing
+ 
+ 
+===================================================================================================
+   
+ 
+Requirements:
+1. All details includes: pass and fail conditions
+2. Clear: 
+3. Consistant: no conflicts
+4. Testabilty
+ 
+RTM: requirement tracability matrix
+req and test cases
+ 
+para: req id, description of req, test case , status
+ 
+Forward RTM  : maps req to test cases
+Backward RTM : maps test case to req
+Bidirectional RTM
+=============================================================
+SDLC(software development lifecycle)
+ 
+1. Planning and req analysis: 
+2. defining requirements: SRS (software requiremnet specifications)
+3. Designing: SRS is taken as a ref: HLD(High Level Design) , LLD (Low Level Design): DDS (Design document specification)
+4. Build the product: DDS as ref
+5. Testing: 
+6. Deployment and maintainace
+ 
+Models:
+Waterfall ,V model, Agile
+========================================================================
+STLC (software testing life cycle)
+ 
+1. Requirement analysis
+2. Test planning
+3. Test case design
+4. Test environment setup
+5. Test case execution - defect reporting
+6. Test closure
+ 
+ 
+Test planning: TPD (Test Plan Document) , TCD (Test Case Document), RTM
+ 
+Test plan doc: Test plan identifier
+               Introduction: need of testing and high level of AUT
+               Test items:components which needs to test
+               Features to be tested
+               Features not to be tested
+               Approach
+               Item pass/fail criteria
+               Suspension criteria and resumption criteria
+               Test deliverables: docs, proofs for milestones
+               Envir needs
+               Staffing/ training needs
+               responsibilities
+               schedule
+               planning risks
+               Approvals you need
+----------------------------------------------------------------------------------------------------------------
+ 
+4. Test Case Design:
+ 
+* Test coverage: measure of size/amount of software that has been validated.
+	Code coverage:no of prog statements tested
+        specification coverage: no of req in SRS that have tested
+ 
+* No of defects found
+ 
+ 
+Test case optimization: 3 tech : Structure based , SPecification based, Experience based
+ 
+A. Structure based : Statement coverage, Decision coverage, Path coverage, Condition coverage (Note: any one of this will be ok)
+ 
+B. Specification based: Equivalance partitioning, Boundry value analysis, Decision table, state transition, Orthogonal array, Use case testing
+ 
+C. Experience based: Exploraytory , Error guessing
+ 
+ 
+               
+A. Structure based  (White box)
+ 
+ 
+coverage %= (No of coverage items exercised / Total no of coverage items )* 100
+ 
+Statement coverage: every statement should be executed at least once. tools to measure(JaCoCo, istanbul)  e.g flow dia
+ 
+Decision coverage: (branch coverage) if else which give true/false decisions, all decisions need to cover
+ 
+Path coverage: Multiple ways you can execute your conditions /decisions
+ 
+Condition coverage: multiple i/ps , e.g. ((x+y<z)AND(y>1000))OR(-----_)
+ 
+ 
+B. Specification based (Black box)
+ 
+Equivalance partitioning:
+ 
+Boumdry Value (BVA)
+========================================================================
+ 
+ 
+ 
+ 
